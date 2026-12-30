@@ -1,0 +1,144 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Electronics - Analog and Digital/Digital Design Projects using Verilog HDL/Communication Protocols/UART/UART_tx
+vfsm
+Z1 !s110 1755785022
+!i10b 1
+!s100 Nfk5:GCN<FImK@Sgf6Jle2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I9RgQFN2VS<;K7U0Rl>XZQ0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1754837151
+8fsm.v
+Ffsm.v
+!i122 0
+L0 1 80
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1755785022.000000
+!s107 UART_tx.v|tb_UART_tx.v|Serializer.v|Parity_calc.v|mux_4x1.v|fsm.v|
+Z6 !s90 fsm.v|mux_4x1.v|Parity_calc.v|Serializer.v|tb_UART_tx.v|UART_tx.v|
+!i113 1
+Z7 tCvgOpt 0
+vmux_4to1
+R1
+!i10b 1
+!s100 =4KMNo0`DVmaPbeGiSRc`3
+R2
+I<_Czm50?26lm3>dAHQ5=03
+R3
+R0
+w1754526735
+8mux_4x1.v
+Fmux_4x1.v
+!i122 0
+L0 1 9
+R4
+r1
+!s85 0
+31
+R5
+Z8 !s107 UART_tx.v|tb_UART_tx.v|Serializer.v|Parity_calc.v|mux_4x1.v|fsm.v|
+R6
+!i113 1
+R7
+vparity_calc
+R1
+!i10b 1
+!s100 Me^`k`Cd4LZ2=bR0G2SdK3
+R2
+I9=WN7;>X8mD]`@zK<Idbl3
+R3
+R0
+w1754526002
+8Parity_calc.v
+FParity_calc.v
+!i122 0
+L0 1 16
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+vserializer
+R1
+!i10b 1
+!s100 WaFZFSBfH@4UR8[DRo]0`0
+R2
+I8b<j7?@Zmzfb4^Z^f_WII3
+R3
+R0
+w1754837617
+8Serializer.v
+FSerializer.v
+!i122 0
+L0 1 32
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+vuart_DUT
+R1
+!i10b 1
+!s100 ]MSalGf[5zF8VC3HHH6fj3
+R2
+IFV<C]R4@9i:BQBL1_jnAL0
+R3
+R0
+w1754837227
+8tb_UART_tx.v
+Ftb_UART_tx.v
+!i122 0
+L0 1 50
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7
+nuart_@d@u@t
+vuart_tx
+R1
+!i10b 1
+!s100 LM:cMdi0h@91HmTeh_a`82
+R2
+IKRDMMUkYXD5d:1SLRR9[N0
+R3
+R0
+w1754579362
+8UART_tx.v
+FUART_tx.v
+!i122 0
+L0 1 20
+R4
+r1
+!s85 0
+31
+R5
+R8
+R6
+!i113 1
+R7

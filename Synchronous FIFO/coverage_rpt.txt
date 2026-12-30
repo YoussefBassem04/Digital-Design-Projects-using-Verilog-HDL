@@ -1,0 +1,434 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /\SyncFIFO_top#dut 
+=== Design Unit: work.SyncFIFO
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      10        10         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\SyncFIFO_top#dut /reset_check
+                     SyncFIFO.sv(64)                    0          1
+/\SyncFIFO_top#dut /Empty_Flag
+                     SyncFIFO.sv(88)                    0          1
+/\SyncFIFO_top#dut /Full_Flag
+                     SyncFIFO.sv(96)                    0          1
+/\SyncFIFO_top#dut /Almost_Full
+                     SyncFIFO.sv(105)                   0          1
+/\SyncFIFO_top#dut /Almost_Empty
+                     SyncFIFO.sv(113)                   0          1
+/\SyncFIFO_top#dut /WR_ACK
+                     SyncFIFO.sv(130)                   0          1
+/\SyncFIFO_top#dut /OVERFLOW
+                     SyncFIFO.sv(133)                   0          1
+/\SyncFIFO_top#dut /UNDERFLOW
+                     SyncFIFO.sv(136)                   0          1
+/\SyncFIFO_top#dut /WR_WRAP
+                     SyncFIFO.sv(139)                   0          1
+/\SyncFIFO_top#dut /RD_WRAP
+                     SyncFIFO.sv(142)                   0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        18        18         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /\SyncFIFO_top#dut 
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File SyncFIFO.sv
+------------------------------------IF Branch------------------------------------
+    18                                    205790     Count coming in to IF
+    18              1                      11712         if (!f_if.rst_n) begin
+    29              1                     135954         else if (f_if.wr_en) begin
+    42              1                      17400         else if (f_if.rd_en) begin
+                                           40724     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                    135954     Count coming in to IF
+    30              1                      81621             if (f_if.full) begin
+    34              1                      54333             else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    43                                     17400     Count coming in to IF
+    43              1                        811             if (f_if.empty) begin
+    47              1                      16589             else begin
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    63                                     88149     Count coming in to IF
+    63              1                      11459             if (!f_if.rst_n) begin
+                                           76690     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                     76614     Count coming in to IF
+    87              1                       6514             if (wr_ptr == rd_ptr) begin
+                                           70100     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                     76614     Count coming in to IF
+    95              1                      14118             if (wr_ptr[$clog2(FIFO_DEPTH)] != rd_ptr[$clog2(FIFO_DEPTH)] && (wr_ptr[$clog2(FIFO_DEPTH)-1:0] == rd_ptr[$clog2(FIFO_DEPTH)-1:0])) begin
+                                           62496     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    104                                    76614     Count coming in to IF
+    104             1                      15073             if ((wr_ptr - rd_ptr) == FIFO_DEPTH - 1) begin
+                                           61541     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                    76614     Count coming in to IF
+    112             1                       7198             if ((wr_ptr - rd_ptr) == 1) begin
+                                           69416     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         5         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /\SyncFIFO_top#dut  --
+
+  File SyncFIFO.sv
+----------------Focused Condition View-------------------
+Line       87 Item    1  (wr_ptr == rd_ptr)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (wr_ptr == rd_ptr)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (wr_ptr == rd_ptr)_0  -                             
+  Row   2:          1  (wr_ptr == rd_ptr)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       95 Item    1  ((wr_ptr[3] != rd_ptr[3]) && (wr_ptr[2:0] == rd_ptr[2:0]))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+                    Input Term   Covered  Reason for no coverage   Hint
+                   -----------  --------  -----------------------  --------------
+      (wr_ptr[3] != rd_ptr[3])         Y
+  (wr_ptr[2:0] == rd_ptr[2:0])         Y
+
+     Rows:       Hits  FEC Target                      Non-masking condition(s)      
+ ---------  ---------  --------------------            -------------------------     
+  Row   1:          1  (wr_ptr[3] != rd_ptr[3])_0      -                             
+  Row   2:          1  (wr_ptr[3] != rd_ptr[3])_1      (wr_ptr[2:0] == rd_ptr[2:0])  
+  Row   3:          1  (wr_ptr[2:0] == rd_ptr[2:0])_0  (wr_ptr[3] != rd_ptr[3])      
+  Row   4:          1  (wr_ptr[2:0] == rd_ptr[2:0])_1  (wr_ptr[3] != rd_ptr[3])      
+
+----------------Focused Condition View-------------------
+Line       104 Item    1  ((wr_ptr - rd_ptr) == (8 - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  ((wr_ptr - rd_ptr) == (8 - 1))         Y
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:          1  ((wr_ptr - rd_ptr) == (8 - 1))_0  -                             
+  Row   2:          1  ((wr_ptr - rd_ptr) == (8 - 1))_1  -                             
+
+----------------Focused Condition View-------------------
+Line       112 Item    1  ((wr_ptr - rd_ptr) == 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  ((wr_ptr - rd_ptr) == 1)         Y
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:          1  ((wr_ptr - rd_ptr) == 1)_0  -                             
+  Row   2:          1  ((wr_ptr - rd_ptr) == 1)_1  -                             
+
+
+
+Directive Coverage:
+    Directives                       6         6         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\SyncFIFO_top#dut /reset_check_C        SyncFIFO Verilog  SVA  SyncFIFO.sv(66) 5768 Covered   
+/\SyncFIFO_top#dut /WR_ACK_C             SyncFIFO Verilog  SVA  SyncFIFO.sv(148)52700 Covered   
+/\SyncFIFO_top#dut /OVERFLOW_C           SyncFIFO Verilog  SVA  SyncFIFO.sv(150)79184 Covered   
+/\SyncFIFO_top#dut /UNDERFLOW_C          SyncFIFO Verilog  SVA  SyncFIFO.sv(152) 781 Covered   
+/\SyncFIFO_top#dut /WR_WRAP_C            SyncFIFO Verilog  SVA  SyncFIFO.sv(154)4636 Covered   
+/\SyncFIFO_top#dut /RD_WRAP_C            SyncFIFO Verilog  SVA  SyncFIFO.sv(156) 588 Covered   
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /\SyncFIFO_top#dut  --
+
+  File SyncFIFO.sv
+----------------Focused Expression View-----------------
+Line       11 Item    1  ((wr_ptr[3] != rd_ptr[3]) && (wr_ptr[2:0] == rd_ptr[2:0]))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+                    Input Term   Covered  Reason for no coverage   Hint
+                   -----------  --------  -----------------------  --------------
+      (wr_ptr[3] != rd_ptr[3])         Y
+  (wr_ptr[2:0] == rd_ptr[2:0])         Y
+
+     Rows:       Hits  FEC Target                      Non-masking condition(s)      
+ ---------  ---------  --------------------            -------------------------     
+  Row   1:          1  (wr_ptr[3] != rd_ptr[3])_0      -                             
+  Row   2:          1  (wr_ptr[3] != rd_ptr[3])_1      (wr_ptr[2:0] == rd_ptr[2:0])  
+  Row   3:          1  (wr_ptr[2:0] == rd_ptr[2:0])_0  (wr_ptr[3] != rd_ptr[3])      
+  Row   4:          1  (wr_ptr[2:0] == rd_ptr[2:0])_1  (wr_ptr[3] != rd_ptr[3])      
+
+----------------Focused Expression View-----------------
+Line       12 Item    1  (((rd_ptr[2:0] - wr_ptr[2:0]) == 1) || ((wr_ptr - rd_ptr) == (8 - 1)))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+                          Input Term   Covered  Reason for no coverage   Hint
+                         -----------  --------  -----------------------  --------------
+  ((rd_ptr[2:0] - wr_ptr[2:0]) == 1)         Y
+      ((wr_ptr - rd_ptr) == (8 - 1))         Y
+
+     Rows:       Hits  FEC Target                            Non-masking condition(s)      
+ ---------  ---------  --------------------                  -------------------------     
+  Row   1:          1  ((rd_ptr[2:0] - wr_ptr[2:0]) == 1)_0  ~((wr_ptr - rd_ptr) == (8 - 1))
+  Row   2:          1  ((rd_ptr[2:0] - wr_ptr[2:0]) == 1)_1  -                             
+  Row   3:          1  ((wr_ptr - rd_ptr) == (8 - 1))_0      ~((rd_ptr[2:0] - wr_ptr[2:0]) == 1)
+  Row   4:          1  ((wr_ptr - rd_ptr) == (8 - 1))_1      ~((rd_ptr[2:0] - wr_ptr[2:0]) == 1)
+
+----------------Focused Expression View-----------------
+Line       13 Item    1  (wr_ptr == rd_ptr)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (wr_ptr == rd_ptr)         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (wr_ptr == rd_ptr)_0  -                             
+  Row   2:          1  (wr_ptr == rd_ptr)_1  -                             
+
+----------------Focused Expression View-----------------
+Line       14 Item    1  ((wr_ptr - rd_ptr) == 1)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  ((wr_ptr - rd_ptr) == 1)         Y
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:          1  ((wr_ptr - rd_ptr) == 1)_0  -                             
+  Row   2:          1  ((wr_ptr - rd_ptr) == 1)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      34        34         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /\SyncFIFO_top#dut  --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File SyncFIFO.sv
+    1                                                module SyncFIFO (
+    2                                                    SyncFIFO_if.DUT f_if
+    3                                                );
+    4                                                
+    5                                                localparam FIFO_WIDTH = 16, FIFO_DEPTH = 8;
+    6                                                
+    7                                                
+    8                                                logic [$clog2(FIFO_DEPTH):0] wr_ptr, rd_ptr;
+    9                                                logic [FIFO_WIDTH - 1:0] fifo [FIFO_DEPTH];
+    10              1                      76613     always @* begin
+    11              1                      76613         f_if.full = (wr_ptr[$clog2(FIFO_DEPTH)] != rd_ptr[$clog2(FIFO_DEPTH)]) && (wr_ptr[$clog2(FIFO_DEPTH)-1:0] == rd_ptr[$clog2(FIFO_DEPTH)-1:0]);
+    12              1                      76613         f_if.almostfull = (((rd_ptr[$clog2(FIFO_DEPTH)-1:0] - wr_ptr[$clog2(FIFO_DEPTH)-1:0]) == 1) || (wr_ptr - rd_ptr) == FIFO_DEPTH - 1);
+    13              1                      76613         f_if.empty = (wr_ptr == rd_ptr);
+    14              1                      76613         f_if.almostempty = ((wr_ptr - rd_ptr) == 1);
+    15                                               end
+    16                                               
+    17              1                     205790     always @(posedge f_if.clk, negedge f_if.rst_n) begin
+    18                                                   if (!f_if.rst_n) begin
+    19              1                      11712             f_if.data_out <= 0;
+    20              1                      11712             f_if.overflow <= 0;
+    21              1                      11712             f_if.underflow <= 0;
+    22              1                      11712             f_if.wr_ack <= 0;
+    23              1                      11712             wr_ptr <= 0;
+    24              1                      11712             rd_ptr <= 0;
+    25              1                      11712             for (int i=0; i<FIFO_DEPTH; ++i) begin
+    25              2                      93696     
+    26              1                      93696                 fifo[i] <= 0;
+    27                                                       end
+    28                                                   end
+    29                                                   else if (f_if.wr_en) begin
+    30                                                       if (f_if.full) begin
+    31              1                      81621                 f_if.overflow <= 1;
+    32              1                      81621                 f_if.wr_ack <= 0;
+    33                                                       end
+    34                                                       else begin
+    35              1                      54333                 fifo[wr_ptr[$clog2(FIFO_DEPTH)-1:0]] <= f_if.data_in;
+    36              1                      54333                 wr_ptr <= wr_ptr + 1;
+    37              1                      54333                 f_if.overflow <= 0;
+    38              1                      54333                 f_if.underflow <= 0;
+    39              1                      54333                 f_if.wr_ack <= 1;
+    40                                                       end
+    41                                                   end
+    42                                                   else if (f_if.rd_en) begin
+    43                                                       if (f_if.empty) begin
+    44              1                        811                 f_if.underflow <= 1;
+    45              1                        811                 f_if.wr_ack <= 0;
+    46                                                       end
+    47                                                       else begin
+    48              1                      16589                 f_if.data_out <= fifo[rd_ptr[$clog2(FIFO_DEPTH)-1:0]];
+    49              1                      16589                 rd_ptr <= rd_ptr + 1;
+    50              1                      16589                 f_if.underflow <= 0;
+    51              1                      16589                 f_if.overflow <= 0;
+    52              1                      16589                 f_if.wr_ack <= 0;
+    53                                                           
+    54                                                       end
+    55                                                   end
+    56                                               end
+    57                                               
+    58                                               `ifdef SIM
+    59                                                   // Assertions only compiled in simulation
+    60                                               
+    61                                                   // 1. Reset Behavior
+    62              1                      88149         always_comb begin
+    63                                                       if (!f_if.rst_n) begin
+    64                                                           reset_check: assert final (wr_ptr == 0 && rd_ptr == 0)
+    65                                                                       else $error("reset_check failed");
+    66                                                           reset_check_C: cover final (wr_ptr == 0 && rd_ptr == 0);
+    67                                                       end
+    68                                                   end
+    69                                               
+    70                                                   // 2. Write Acknowledge
+    71                                                   property Write_Acknowledge;
+    72                                                       disable iff (!f_if.rst_n) @(posedge f_if.clk)  (f_if.wr_en && !f_if.full) |=> f_if.wr_ack;
+    73                                                   endproperty
+    74                                               
+    75                                                   // 3. Overflow Detection
+    76                                                   property Overflow_Detection;
+    77                                                       disable iff (!f_if.rst_n) @(posedge f_if.clk) (f_if.wr_en && f_if.full) |=> f_if.overflow;
+    78                                                   endproperty
+    79                                               
+    80                                                   // 4. Underflow Detection
+    81                                                   property Underflow_Detection;
+    82                                                       disable iff (!f_if.rst_n) @(posedge f_if.clk) (f_if.rd_en && f_if.empty && !f_if.wr_en) |=> f_if.underflow;
+    83                                                   endproperty
+    84                                               
+    85                                                   // 5. Empty Flag Assertion
+    86              1                      76614         always_comb begin
+    87                                                       if (wr_ptr == rd_ptr) begin
+    88                                                           Empty_Flag: assert final (f_if.empty == 1)
+    89                                                                       else $error("Empty_Flag failed");
+    90                                                       end
+    91                                                   end
+    92                                               
+    93                                                   // 6. Full Flag Assertion
+    94              1                      76614         always_comb begin
+    95                                                       if (wr_ptr[$clog2(FIFO_DEPTH)] != rd_ptr[$clog2(FIFO_DEPTH)] && (wr_ptr[$clog2(FIFO_DEPTH)-1:0] == rd_ptr[$clog2(FIFO_DEPTH)-1:0])) begin
+    96                                                           Full_Flag: assert final (f_if.full == 1)
+    97                                                                      else $error("Full_Flag failed");
+    98                                               
+    99                                                       end
+    100                                                  end
+    101                                              
+    102                                                  // 7. Almost Full Condition
+    103             1                      76614         always_comb begin
+    104                                                      if ((wr_ptr - rd_ptr) == FIFO_DEPTH - 1) begin
+    105                                                          Almost_Full: assert final (f_if.almostfull == 1)
+    106                                                                       else $error("Almost_Full failed");
+    107                                                      end
+    108                                                  end
+    109                                              
+    110                                                  // 8. Almost Empty Condition
+    111             1                      76614         always_comb begin
+
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         16        16         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /\SyncFIFO_top#dut  --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                       rd_ptr[3-0]           1           1      100.00 
+                                       wr_ptr[3-0]           1           1      100.00 
+
+Total Node Count     =          8 
+Toggled Node Count   =          8 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (16 of 16 bins)
+
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/\SyncFIFO_top#dut /reset_check_C        SyncFIFO Verilog  SVA  SyncFIFO.sv(66) 5768 Covered   
+/\SyncFIFO_top#dut /WR_ACK_C             SyncFIFO Verilog  SVA  SyncFIFO.sv(148)52700 Covered   
+/\SyncFIFO_top#dut /OVERFLOW_C           SyncFIFO Verilog  SVA  SyncFIFO.sv(150)79184 Covered   
+/\SyncFIFO_top#dut /UNDERFLOW_C          SyncFIFO Verilog  SVA  SyncFIFO.sv(152) 781 Covered   
+/\SyncFIFO_top#dut /WR_WRAP_C            SyncFIFO Verilog  SVA  SyncFIFO.sv(154)4636 Covered   
+/\SyncFIFO_top#dut /RD_WRAP_C            SyncFIFO Verilog  SVA  SyncFIFO.sv(156) 588 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 6
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/\SyncFIFO_top#dut /reset_check
+                     SyncFIFO.sv(64)                    0          1
+/\SyncFIFO_top#dut /Empty_Flag
+                     SyncFIFO.sv(88)                    0          1
+/\SyncFIFO_top#dut /Full_Flag
+                     SyncFIFO.sv(96)                    0          1
+/\SyncFIFO_top#dut /Almost_Full
+                     SyncFIFO.sv(105)                   0          1
+/\SyncFIFO_top#dut /Almost_Empty
+                     SyncFIFO.sv(113)                   0          1
+/\SyncFIFO_top#dut /WR_ACK
+                     SyncFIFO.sv(130)                   0          1
+/\SyncFIFO_top#dut /OVERFLOW
+                     SyncFIFO.sv(133)                   0          1
+/\SyncFIFO_top#dut /UNDERFLOW
+                     SyncFIFO.sv(136)                   0          1
+/\SyncFIFO_top#dut /WR_WRAP
+                     SyncFIFO.sv(139)                   0          1
+/\SyncFIFO_top#dut /RD_WRAP
+                     SyncFIFO.sv(142)                   0          1
+
+Total Coverage By Instance (filtered view): 100.00%
+

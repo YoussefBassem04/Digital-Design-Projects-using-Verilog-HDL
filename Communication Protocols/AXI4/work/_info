@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Electronics - Analog and Digital/Digital Design Projects using Verilog HDL/Communication Protocols/AXI4
+vaxi4_mem
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1783710130
+!i10b 1
+!s100 TN321M]CkTS[C3SC`eEk[0
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IHUno<7z`M`NBUlUPQbYo<2
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1783588373
+8axi4_mem.sv
+Faxi4_mem.sv
+!i122 40
+L0 1 28
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1783710130.000000
+!s107 axi4_tb.sv|axi4_slave.sv|axi4_mem.sv|
+Z7 !s90 -reportprogress|300|axi4_mem.sv|axi4_slave.sv|axi4_tb.sv|
+!i113 1
+Z8 tCvgOpt 0
+vaxi4_slave
+R1
+R2
+!i10b 1
+!s100 4?h@;T7Ko[V:]@=n]J^QL2
+R3
+I=:5m<VIbLPU>4Ye7Nk<g`2
+R4
+S1
+R0
+w1783613858
+8axi4_slave.sv
+Faxi4_slave.sv
+!i122 40
+L0 1 194
+R5
+r1
+!s85 0
+31
+R6
+Z9 !s107 axi4_tb.sv|axi4_slave.sv|axi4_mem.sv|
+R7
+!i113 1
+R8
+vaxi4_tb
+R1
+R2
+!i10b 1
+!s100 ?V5?9TgZY]8cRB[<0zRSo3
+R3
+I5[6OY]SE5Y?_U0=RkA5Xi0
+R4
+S1
+R0
+w1783615627
+8axi4_tb.sv
+Faxi4_tb.sv
+!i122 40
+L0 1 199
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
