@@ -1,0 +1,1138 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Sun Nov 29 00:21:20 2026
+# Process ID: 16532
+# Current directory: C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.runs/synth_1
+# Command line: vivado.exe -log conv1_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source conv1_top.tcl
+# Log file: C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.runs/synth_1/conv1_top.vds
+# Journal file: C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source conv1_top.tcl -notrace
+Command: synth_design -top conv1_top -part xcvu9p-flga2104-2L-e -flatten_hierarchy none -directive AreaOptimized_high
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu9p'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu9p'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 23144 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 441.109 ; gain = 74.500
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'conv1_top' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_top.sv:5]
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter ACTIVE_CHANNELS bound to: 6 - type: integer 
+	Parameter IMAGE_USE_BRAM bound to: 1'b0 
+	Parameter COEFF_USE_BRAM bound to: 1'b0 
+	Parameter KERNEL bound to: 5 - type: integer 
+	Parameter OUT_W bound to: 28 - type: integer 
+	Parameter OUT_H bound to: 28 - type: integer 
+	Parameter NWIN bound to: 784 - type: integer 
+	Parameter INDEX_W bound to: 10 - type: integer 
+	Parameter ROW_W bound to: 5 - type: integer 
+	Parameter COL_W bound to: 5 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 0 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: -95082 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 0 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mult_acc_1stage' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/mult_acc_1stage.sv:5]
+	Parameter FIXED_K bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'DSP48E2' [C:/Xilinx/Vivado/2018.2/scripts/rt/data/unisim_comp.v:3564]
+	Parameter ACASCREG bound to: 0 - type: integer 
+	Parameter ADREG bound to: 0 - type: integer 
+	Parameter ALUMODEREG bound to: 0 - type: integer 
+	Parameter AMULTSEL bound to: A - type: string 
+	Parameter AREG bound to: 0 - type: integer 
+	Parameter AUTORESET_PATDET bound to: NO_RESET - type: string 
+	Parameter AUTORESET_PRIORITY bound to: RESET - type: string 
+	Parameter A_INPUT bound to: DIRECT - type: string 
+	Parameter BCASCREG bound to: 0 - type: integer 
+	Parameter BMULTSEL bound to: B - type: string 
+	Parameter BREG bound to: 0 - type: integer 
+	Parameter B_INPUT bound to: DIRECT - type: string 
+	Parameter CARRYINREG bound to: 0 - type: integer 
+	Parameter CARRYINSELREG bound to: 0 - type: integer 
+	Parameter CREG bound to: 0 - type: integer 
+	Parameter DREG bound to: 0 - type: integer 
+	Parameter INMODEREG bound to: 0 - type: integer 
+	Parameter IS_ALUMODE_INVERTED bound to: 4'b0000 
+	Parameter IS_CARRYIN_INVERTED bound to: 1'b0 
+	Parameter IS_CLK_INVERTED bound to: 1'b0 
+	Parameter IS_INMODE_INVERTED bound to: 5'b00000 
+	Parameter IS_OPMODE_INVERTED bound to: 9'b000000000 
+	Parameter IS_RSTALLCARRYIN_INVERTED bound to: 1'b0 
+	Parameter IS_RSTALUMODE_INVERTED bound to: 1'b0 
+	Parameter IS_RSTA_INVERTED bound to: 1'b0 
+	Parameter IS_RSTB_INVERTED bound to: 1'b0 
+	Parameter IS_RSTCTRL_INVERTED bound to: 1'b0 
+	Parameter IS_RSTC_INVERTED bound to: 1'b0 
+	Parameter IS_RSTD_INVERTED bound to: 1'b0 
+	Parameter IS_RSTINMODE_INVERTED bound to: 1'b0 
+	Parameter IS_RSTM_INVERTED bound to: 1'b0 
+	Parameter IS_RSTP_INVERTED bound to: 1'b0 
+	Parameter MASK bound to: 48'b001111111111111111111111111111111111111111111111 
+	Parameter MREG bound to: 0 - type: integer 
+	Parameter OPMODEREG bound to: 0 - type: integer 
+	Parameter PATTERN bound to: 48'b000000000000000000000000000000000000000000000000 
+	Parameter PREADDINSEL bound to: A - type: string 
+	Parameter PREG bound to: 1 - type: integer 
+	Parameter RND bound to: 48'b000000000000000000000000000000000000000000000000 
+	Parameter SEL_MASK bound to: MASK - type: string 
+	Parameter SEL_PATTERN bound to: PATTERN - type: string 
+	Parameter USE_MULT bound to: MULTIPLY - type: string 
+	Parameter USE_PATTERN_DETECT bound to: NO_PATDET - type: string 
+	Parameter USE_SIMD bound to: ONE48 - type: string 
+	Parameter USE_WIDEXOR bound to: FALSE - type: string 
+	Parameter XORSIMD bound to: XOR24_48_96 - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'DSP48E2' (1#1) [C:/Xilinx/Vivado/2018.2/scripts/rt/data/unisim_comp.v:3564]
+INFO: [Synth 8-6155] done synthesizing module 'mult_acc_1stage' (2#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/mult_acc_1stage.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 0 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom' (3#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5' (4#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top__parameterized0' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 1 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: -18903 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5__parameterized0' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 1 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom__parameterized0' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 1 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom__parameterized0' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5__parameterized0' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top__parameterized0' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top__parameterized1' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 2 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: -605407 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5__parameterized1' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 2 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 3 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom__parameterized1' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 2 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom__parameterized1' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5__parameterized1' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top__parameterized1' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top__parameterized2' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 3 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: 10471 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5__parameterized2' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 3 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mult_acc_1stage__parameterized0' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/mult_acc_1stage.sv:5]
+	Parameter FIXED_K bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mult_acc_1stage__parameterized0' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/mult_acc_1stage.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom__parameterized2' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 3 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom__parameterized2' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5__parameterized2' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top__parameterized2' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top__parameterized3' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 4 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: 443708 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5__parameterized3' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 4 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom__parameterized3' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 4 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom__parameterized3' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5__parameterized3' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top__parameterized3' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_channel_top__parameterized4' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+	Parameter CHANNEL bound to: 5 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter BIAS_0 bound to: -95082 - type: integer 
+	Parameter BIAS_1 bound to: -18903 - type: integer 
+	Parameter BIAS_2 bound to: -605407 - type: integer 
+	Parameter BIAS_3 bound to: 10471 - type: integer 
+	Parameter BIAS_4 bound to: 443708 - type: integer 
+	Parameter BIAS_5 bound to: -28198 - type: integer 
+	Parameter BIAS_Q32 bound to: -28198 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'convcore5__parameterized4' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+	Parameter CHANNEL bound to: 5 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter K_CONST bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_coeff_rom__parameterized4' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+	Parameter CHANNEL bound to: 5 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_coeff_rom__parameterized4' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_coeff_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'convcore5__parameterized4' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/convcore5.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_channel_top__parameterized4' (5#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_channel_top.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'conv1_fsm' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_fsm.sv:3]
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter KERNEL bound to: 5 - type: integer 
+	Parameter ROW_W bound to: 5 - type: integer 
+	Parameter COL_W bound to: 5 - type: integer 
+	Parameter OUT_W bound to: 28 - type: integer 
+	Parameter OUT_H bound to: 28 - type: integer 
+	Parameter NWIN bound to: 784 - type: integer 
+	Parameter INDEX_W bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'conv1_fsm' (6#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_fsm.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_rom' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:37]
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter ROW_W bound to: 5 - type: integer 
+	Parameter COL_W bound to: 5 - type: integer 
+	Parameter WORDS_PER_ROW bound to: 7 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_bank' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+	Parameter BANK bound to: 0 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* rom_style = "distributed" *) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:26]
+INFO: [Synth 8-3876] $readmem data file 'image_bank0.mem' is read successfully [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:27]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_bank' (7#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_bank__parameterized0' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+	Parameter BANK bound to: 1 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'image_bank1.mem' is read successfully [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_bank__parameterized0' (7#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_bank__parameterized1' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+	Parameter BANK bound to: 2 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'image_bank2.mem' is read successfully [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:29]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_bank__parameterized1' (7#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_bank__parameterized2' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+	Parameter BANK bound to: 3 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'image_bank3.mem' is read successfully [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:30]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_bank__parameterized2' (7#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'conv1_image_bank__parameterized3' [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+	Parameter BANK bound to: 4 - type: integer 
+	Parameter USE_BRAM bound to: 1'b0 
+	Parameter IMG_W bound to: 32 - type: integer 
+	Parameter IMG_H bound to: 32 - type: integer 
+	Parameter BANK_DEPTH bound to: 224 - type: integer 
+	Parameter ADDR_W bound to: 8 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'image_bank4.mem' is read successfully [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:31]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_bank__parameterized3' (7#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_image_rom' (8#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_image_rom.sv:37]
+INFO: [Synth 8-6155] done synthesizing module 'conv1_top' (9#1) [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/rtl/conv1_top.sv:5]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[31]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[30]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[29]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[28]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[27]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[26]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[25]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[24]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[23]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[22]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[21]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[31]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[30]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[29]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[28]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[27]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[26]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[25]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[24]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[23]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[22]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[21]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 496.758 ; gain = 130.148
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 496.758 ; gain = 130.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 496.758 ; gain = 130.148
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 30 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Device 21-403] Loading part xcvu9p-flga2104-2L-e
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.srcs/constrs_1/new/cons.xdc]
+Finished Parsing XDC File [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.srcs/constrs_1/new/cons.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.srcs/constrs_1/new/cons.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/conv1_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/conv1_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 30 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD_DATA, DSP_PREADD): 30 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1613.816 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1613.816 ; gain = 1247.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcvu9p-flga2104-2L-e
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1613.816 ; gain = 1247.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:14 ; elapsed = 00:00:14 . Memory (MB): peak = 1613.816 ; gain = 1247.207
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'conv1_fsm'
+INFO: [Synth 8-5544] ROM "state" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "issue_row" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "output_row" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "output_col" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5544] ROM "row_valid" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5546] ROM "state" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "lut_rom.mem". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "lut_rom.mem". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "lut_rom.mem". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "lut_rom.mem". This will be implemented in logic
+INFO: [Synth 8-5542] Attribute ram_style/rom_style = distributed specified for ROM  "lut_rom.mem". This will be implemented in logic
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                           000001 |                              000
+                 S_PRIME |                           000010 |                              001
+                 S_ISSUE |                           000100 |                              010
+                  S_WAIT |                           001000 |                              011
+                  S_DONE |                           010000 |                              100
+                  iSTATE |                           100000 |                              111
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'conv1_fsm'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1613.816 ; gain = 1247.207
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 36    
+	   4 Input     24 Bit       Adders := 30    
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 4     
+	   3 Input      5 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	              160 Bit    Registers := 6     
+	              105 Bit    Registers := 6     
+	               48 Bit    Registers := 42    
+	               32 Bit    Registers := 11    
+	               10 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 48    
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 6     
+	   2 Input     32 Bit        Muxes := 12    
+	   2 Input     24 Bit        Muxes := 90    
+	   6 Input     10 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 30    
+	   6 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   3 Input      5 Bit        Muxes := 1     
+	   6 Input      5 Bit        Muxes := 2     
+	   2 Input      3 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 7     
+	   3 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 4     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module conv1_fsm 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 1     
+	   3 Input      5 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               10 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   6 Input     10 Bit        Muxes := 1     
+	   6 Input      6 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 1     
+	   3 Input      5 Bit        Muxes := 1     
+	   6 Input      5 Bit        Muxes := 2     
+	   2 Input      3 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 7     
+	   3 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 4     
+Module conv1_image_bank 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module conv1_image_bank__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module conv1_image_bank__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module conv1_image_bank__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module conv1_image_bank__parameterized3 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module conv1_image_rom 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 4     
+Module conv1_coeff_rom 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module mult_acc_1stage 
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input     24 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     24 Bit        Muxes := 3     
+	   2 Input      8 Bit        Muxes := 1     
+Module convcore5 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+Module conv1_coeff_rom__parameterized0 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module convcore5__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+Module conv1_coeff_rom__parameterized1 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module convcore5__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+Module conv1_coeff_rom__parameterized2 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module mult_acc_1stage__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input     24 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     24 Bit        Muxes := 3     
+	   2 Input      8 Bit        Muxes := 1     
+Module convcore5__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+Module conv1_coeff_rom__parameterized3 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module convcore5__parameterized3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top__parameterized3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+Module conv1_coeff_rom__parameterized4 
+Detailed RTL Component Info : 
++---Registers : 
+	              105 Bit    Registers := 1     
++---Muxes : 
+	   6 Input    105 Bit        Muxes := 1     
+Module convcore5__parameterized4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               48 Bit    Registers := 6     
+	                1 Bit    Registers := 7     
+Module conv1_channel_top__parameterized4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     48 Bit       Adders := 2     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 6840 (col length:120)
+BRAMs: 4320 (col length: RAMB18 360 RAMB36 180)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "output_col" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[31]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[30]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[29]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[28]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[27]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[26]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[25]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[24]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[23]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[22]
+WARNING: [Synth 8-3331] design mult_acc_1stage__parameterized0 has unconnected port Xq[21]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[31]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[30]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[29]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[28]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[27]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[26]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[25]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[24]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[23]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[22]
+WARNING: [Synth 8-3331] design mult_acc_1stage has unconnected port Xq[21]
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[20]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[20]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[20]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[20]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[21]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[21]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[21]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[21]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[21]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[22]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[22]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[22]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[22]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[22]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[23]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[23]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[23]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[23]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[23]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[24]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[24]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[24]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[24]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[24]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[25]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[25]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[25]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[25]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[25]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[26]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[26]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[26]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[26]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[26]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[27]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[27]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[27]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[27]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[27]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[28]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[28]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[28]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[28]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[28]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[29]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[29]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[29]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[29]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[29]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[4].u_bank/lut_rom.dout_reg[30]' (FDE) to 'u_image/banks[4].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[3].u_bank/lut_rom.dout_reg[30]' (FDE) to 'u_image/banks[3].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[2].u_bank/lut_rom.dout_reg[30]' (FDE) to 'u_image/banks[2].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[1].u_bank/lut_rom.dout_reg[30]' (FDE) to 'u_image/banks[1].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_image/banks[0].u_bank/lut_rom.dout_reg[30]' (FDE) to 'u_image/banks[0].u_bank/lut_rom.dout_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[4].u_bank /\lut_rom.dout_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[3].u_bank /\lut_rom.dout_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[2].u_bank /\lut_rom.dout_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[1].u_bank /\lut_rom.dout_reg[31] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[0].u_bank /\lut_rom.dout_reg[31] )
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[0]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[27]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[1]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[2]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[2]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[40]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[3]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[31]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[4]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[47]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[5]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[7]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[6]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[59]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[7]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[36]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[8]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[25]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[9]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[66]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[10]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[50]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[11]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[49]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[12]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[24]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[13]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[33]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[14]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[28]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[15]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[35]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[16]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[60]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[17]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[67]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[18]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[54]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[19]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[20]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[20]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[21]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[21]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[22]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[22]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[23]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[24]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[62]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[5].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[25] )
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[26]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[68]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[27]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[39]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[28]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[48]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[29]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[77]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[30]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[56]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[31]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[45]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[32]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[63]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[33]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[34]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[34]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[51]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[35]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[52]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[36]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[70]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[37]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[73]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[38]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[95]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[39]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[80]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[40]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[41]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[41]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[88]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[42]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[46]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[43]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[44]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[45]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[85]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[46]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[82]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[48]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[55]'
+INFO: [Synth 8-3886] merging instance 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[49]' (FD) to 'channels[5].active.u_channel/core/rom/lut_implementation.coeff_q_reg[84]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[4].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[51] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[3].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[95] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[2].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[85] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[1].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[94] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\channels[0].active.u_channel /core/rom/\lut_implementation.coeff_q_reg[91] )
+WARNING: [Synth 8-3332] Sequential element (lut_rom.dout_reg[31]) is unused and will be removed from module conv1_image_bank.
+WARNING: [Synth 8-3332] Sequential element (lut_rom.dout_reg[31]) is unused and will be removed from module conv1_image_bank__parameterized0.
+WARNING: [Synth 8-3332] Sequential element (lut_rom.dout_reg[31]) is unused and will be removed from module conv1_image_bank__parameterized1.
+WARNING: [Synth 8-3332] Sequential element (lut_rom.dout_reg[31]) is unused and will be removed from module conv1_image_bank__parameterized2.
+WARNING: [Synth 8-3332] Sequential element (lut_rom.dout_reg[31]) is unused and will be removed from module conv1_image_bank__parameterized3.
+WARNING: [Synth 8-3332] Sequential element (lut_implementation.coeff_q_reg[91]) is unused and will be removed from module conv1_coeff_rom.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[159]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[158]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[157]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[156]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[155]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[154]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[153]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[152]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[151]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[150]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[149]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[127]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[126]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[125]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[124]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[123]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[122]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[121]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[120]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[119]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[118]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[117]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[95]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[94]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[93]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[92]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[91]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[90]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[89]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[88]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[87]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[86]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[85]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[63]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[62]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[61]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[60]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[59]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[58]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[57]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[56]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[55]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[54]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[53]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[31]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[30]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[29]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[28]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[27]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[26]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[25]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[24]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[23]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[22]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (pixels_q_reg[21]) is unused and will be removed from module convcore5.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[47]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[46]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[45]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[44]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[43]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[42]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[41]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[40]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[39]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[38]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[37]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[36]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[35]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[34]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[33]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[32]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[31]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[30]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[29]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[28]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[27]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[26]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[25]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[24]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[23]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[22]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[21]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[20]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[19]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[18]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[17]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[16]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[15]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[14]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[13]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[12]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[11]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[10]) is unused and will be removed from module conv1_channel_top.
+WARNING: [Synth 8-3332] Sequential element (raw_sum_reg[9]) is unused and will be removed from module conv1_channel_top.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (u_image/\banks[4].u_bank /\lut_rom.dout_reg[19] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:35 . Memory (MB): peak = 1613.816 ; gain = 1247.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM:
++-----------------+------------+---------------+----------------+
+|Module Name      | RTL Object | Depth x Width | Implemented As | 
++-----------------+------------+---------------+----------------+
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
+|conv1_image_bank | p_0_out    | 256x32        | LUT            | 
++-----------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:41 ; elapsed = 00:00:43 . Memory (MB): peak = 1974.320 ; gain = 1607.711
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:43 ; elapsed = 00:00:46 . Memory (MB): peak = 2043.863 ; gain = 1677.254
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:45 ; elapsed = 00:00:48 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |BUFG            |     1|
+|2     |CARRY8          |   282|
+|3     |DSP_ALU         |    30|
+|4     |DSP_A_B_DATA    |    30|
+|5     |DSP_C_DATA      |    30|
+|6     |DSP_MULTIPLIER  |    30|
+|7     |DSP_M_DATA      |    30|
+|8     |DSP_OUTPUT      |    30|
+|9     |DSP_PREADD      |    30|
+|10    |DSP_PREADD_DATA |    30|
+|11    |LUT1            |   136|
+|12    |LUT2            |  1516|
+|13    |LUT3            |   155|
+|14    |LUT4            |   185|
+|15    |LUT5            |   410|
+|16    |LUT6            |  1266|
+|17    |MUXF7           |   160|
+|18    |MUXF8           |    80|
+|19    |FDRE            |  2861|
+|20    |FDSE            |     1|
+|21    |IBUF            |     3|
+|22    |OBUF            |   205|
++------+----------------+------+
+
+Report Instance Areas: 
++------+---------------------------------+------------------------------------+------+
+|      |Instance                         |Module                              |Cells |
++------+---------------------------------+------------------------------------+------+
+|1     |top                              |                                    |  7501|
+|2     |  u_fsm                          |conv1_fsm                           |    83|
+|3     |  u_image                        |conv1_image_rom                     |   913|
+|4     |    \banks[0].u_bank             |conv1_image_bank                    |   160|
+|5     |    \banks[1].u_bank             |conv1_image_bank__parameterized0    |   163|
+|6     |    \banks[2].u_bank             |conv1_image_bank__parameterized1    |   160|
+|7     |    \banks[3].u_bank             |conv1_image_bank__parameterized2    |   160|
+|8     |  \channels[0].active.u_channel  |conv1_channel_top                   |  1077|
+|9     |    core                         |convcore5                           |  1014|
+|10    |      rom                        |conv1_coeff_rom                     |    58|
+|11    |      \lane[0].mac               |mult_acc_1stage__1                  |    75|
+|12    |        u_dsp                    |u_dsp_funnel                        |     8|
+|13    |      \lane[1].mac               |mult_acc_1stage__2                  |    75|
+|14    |        u_dsp                    |u_dsp_funnel__1                     |     8|
+|15    |      \lane[2].mac               |mult_acc_1stage__3                  |    56|
+|16    |        u_dsp                    |u_dsp_funnel__2                     |     8|
+|17    |      \lane[3].mac               |mult_acc_1stage__4                  |    57|
+|18    |        u_dsp                    |u_dsp_funnel__3                     |     8|
+|19    |      \lane[4].mac               |mult_acc_1stage__5                  |    75|
+|20    |        u_dsp                    |u_dsp_funnel__4                     |     8|
+|21    |  \channels[1].active.u_channel  |conv1_channel_top__parameterized0   |  1077|
+|22    |    core                         |convcore5__parameterized0           |  1013|
+|23    |      rom                        |conv1_coeff_rom__parameterized0     |    59|
+|24    |      \lane[0].mac               |mult_acc_1stage__6                  |    75|
+|25    |        u_dsp                    |u_dsp_funnel__5                     |     8|
+|26    |      \lane[1].mac               |mult_acc_1stage__7                  |    55|
+|27    |        u_dsp                    |u_dsp_funnel__6                     |     8|
+|28    |      \lane[2].mac               |mult_acc_1stage__8                  |    75|
+|29    |        u_dsp                    |u_dsp_funnel__7                     |     8|
+|30    |      \lane[3].mac               |mult_acc_1stage__9                  |    57|
+|31    |        u_dsp                    |u_dsp_funnel__8                     |     8|
+|32    |      \lane[4].mac               |mult_acc_1stage__10                 |    75|
+|33    |        u_dsp                    |u_dsp_funnel__9                     |     8|
+|34    |  \channels[2].active.u_channel  |conv1_channel_top__parameterized1   |  1089|
+|35    |    core                         |convcore5__parameterized1           |  1029|
+|36    |      rom                        |conv1_coeff_rom__parameterized1     |    56|
+|37    |      \lane[0].mac               |mult_acc_1stage__11                 |    75|
+|38    |        u_dsp                    |u_dsp_funnel__10                    |     8|
+|39    |      \lane[1].mac               |mult_acc_1stage__12                 |    75|
+|40    |        u_dsp                    |u_dsp_funnel__11                    |     8|
+|41    |      \lane[2].mac               |mult_acc_1stage__13                 |    75|
+|42    |        u_dsp                    |u_dsp_funnel__12                    |     8|
+|43    |      \lane[3].mac               |mult_acc_1stage__14                 |    75|
+|44    |        u_dsp                    |u_dsp_funnel__13                    |     8|
+|45    |      \lane[4].mac               |mult_acc_1stage                     |    56|
+|46    |        u_dsp                    |u_dsp_funnel__14                    |     8|
+|47    |  \channels[3].active.u_channel  |conv1_channel_top__parameterized2   |  1012|
+|48    |    core                         |convcore5__parameterized2           |   960|
+|49    |      rom                        |conv1_coeff_rom__parameterized2     |    58|
+|50    |      \lane[0].mac               |mult_acc_1stage__parameterized0__1  |    57|
+|51    |        u_dsp                    |u_dsp_funnel__15                    |     8|
+|52    |      \lane[1].mac               |mult_acc_1stage__parameterized0__2  |    57|
+|53    |        u_dsp                    |u_dsp_funnel__16                    |     8|
+|54    |      \lane[2].mac               |mult_acc_1stage__parameterized0__3  |    57|
+|55    |        u_dsp                    |u_dsp_funnel__17                    |     8|
+|56    |      \lane[3].mac               |mult_acc_1stage__parameterized0__4  |    57|
+|57    |        u_dsp                    |u_dsp_funnel__18                    |     8|
+|58    |      \lane[4].mac               |mult_acc_1stage__parameterized0__5  |    57|
+|59    |        u_dsp                    |u_dsp_funnel__19                    |     8|
+|60    |  \channels[4].active.u_channel  |conv1_channel_top__parameterized3   |  1014|
+|61    |    core                         |convcore5__parameterized3           |   962|
+|62    |      rom                        |conv1_coeff_rom__parameterized3     |    60|
+|63    |      \lane[0].mac               |mult_acc_1stage__parameterized0__6  |    57|
+|64    |        u_dsp                    |u_dsp_funnel__20                    |     8|
+|65    |      \lane[1].mac               |mult_acc_1stage__parameterized0__7  |    57|
+|66    |        u_dsp                    |u_dsp_funnel__21                    |     8|
+|67    |      \lane[2].mac               |mult_acc_1stage__parameterized0__8  |    57|
+|68    |        u_dsp                    |u_dsp_funnel__22                    |     8|
+|69    |      \lane[3].mac               |mult_acc_1stage__parameterized0__9  |    57|
+|70    |        u_dsp                    |u_dsp_funnel__23                    |     8|
+|71    |      \lane[4].mac               |mult_acc_1stage__parameterized0__10 |    57|
+|72    |        u_dsp                    |u_dsp_funnel__24                    |     8|
+|73    |  \channels[5].active.u_channel  |conv1_channel_top__parameterized4   |  1027|
+|74    |    core                         |convcore5__parameterized4           |   963|
+|75    |      rom                        |conv1_coeff_rom__parameterized4     |    61|
+|76    |      \lane[0].mac               |mult_acc_1stage__parameterized0__11 |    57|
+|77    |        u_dsp                    |u_dsp_funnel__25                    |     8|
+|78    |      \lane[1].mac               |mult_acc_1stage__parameterized0__12 |    57|
+|79    |        u_dsp                    |u_dsp_funnel__26                    |     8|
+|80    |      \lane[2].mac               |mult_acc_1stage__parameterized0__13 |    57|
+|81    |        u_dsp                    |u_dsp_funnel__27                    |     8|
+|82    |      \lane[3].mac               |mult_acc_1stage__parameterized0__14 |    57|
+|83    |        u_dsp                    |u_dsp_funnel__28                    |     8|
+|84    |      \lane[4].mac               |mult_acc_1stage__parameterized0     |    57|
+|85    |        u_dsp                    |u_dsp_funnel__29                    |     8|
++------+---------------------------------+------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:46 ; elapsed = 00:00:49 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 662 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 2043.930 ; gain = 560.262
+Synthesis Optimization Complete : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 2043.930 ; gain = 1677.320
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 556 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 34 instances were transformed.
+  BUFG => BUFGCE: 1 instances
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD_DATA, DSP_PREADD): 30 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 3 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+206 Infos, 144 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:56 ; elapsed = 00:01:00 . Memory (MB): peak = 2120.812 ; gain = 1815.094
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'C:/CUFE/Fall 26/ML/Labs/Assignment1/Conv1_Parameterized/Conv1/Conv1.runs/synth_1/conv1_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file conv1_top_utilization_synth.rpt -pb conv1_top_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.613 . Memory (MB): peak = 2120.812 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 29 00:22:24 2026...

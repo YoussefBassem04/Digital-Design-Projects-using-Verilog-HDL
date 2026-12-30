@@ -1,0 +1,93 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Sun Nov 29 00:25:22 2026
+| Host         : MSI running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file conv1_top_control_sets_placed.rpt
+| Design       : conv1_top
+| Device       : xcvu9p
+--------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    27 |
+| Unused register locations in slices containing registers |    14 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      6 |            1 |
+|     10 |            2 |
+|    16+ |           24 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             192 |           20 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |            1936 |          250 |
+| Yes          | No                    | No                     |             162 |           47 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            3512 |          268 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+----------------------------------------------+--------------------+------------------+----------------+
+|  Clock Signal  |                 Enable Signal                |  Set/Reset Signal  | Slice Load Count | Bel Load Count |
++----------------+----------------------------------------------+--------------------+------------------+----------------+
+|  clk_IBUF_BUFG | u_fsm/issue_row[2]_i_1_n_0                   | rst_IBUF_inst/O    |                3 |              6 |
+|  clk_IBUF_BUFG | u_fsm/FSM_onehot_state[5]_i_1_n_0            | rst_IBUF_inst/O    |                1 |             10 |
+|  clk_IBUF_BUFG | u_fsm/output_row[4]_i_1_n_0                  | rst_IBUF_inst/O    |                1 |             10 |
+|  clk_IBUF_BUFG | u_fsm/output_col[4]_i_1_n_0                  | rst_IBUF_inst/O    |                7 |             30 |
+|  clk_IBUF_BUFG |                                              | u_fsm/row_index[1] |               10 |             66 |
+|  clk_IBUF_BUFG | channels[0].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG | channels[1].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG | channels[2].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG | channels[3].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG | channels[4].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG | channels[5].active.u_channel/core/reduce3_en | rst_IBUF_inst/O    |                6 |             96 |
+|  clk_IBUF_BUFG |                                              | u_fsm/row_index[2] |               19 |            148 |
+|  clk_IBUF_BUFG | u_fsm/mem_rd_en                              |                    |               47 |            162 |
+|  clk_IBUF_BUFG |                                              |                    |               20 |            192 |
+|  clk_IBUF_BUFG | channels[0].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               23 |            192 |
+|  clk_IBUF_BUFG | channels[1].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               14 |            192 |
+|  clk_IBUF_BUFG | channels[2].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               24 |            192 |
+|  clk_IBUF_BUFG | channels[3].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               23 |            192 |
+|  clk_IBUF_BUFG | channels[4].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               19 |            192 |
+|  clk_IBUF_BUFG | channels[5].active.u_channel/core/reduce2_en | rst_IBUF_inst/O    |               20 |            192 |
+|  clk_IBUF_BUFG | channels[0].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               16 |            288 |
+|  clk_IBUF_BUFG | channels[1].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               12 |            288 |
+|  clk_IBUF_BUFG | channels[2].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               19 |            288 |
+|  clk_IBUF_BUFG | channels[3].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               20 |            288 |
+|  clk_IBUF_BUFG | channels[4].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               16 |            288 |
+|  clk_IBUF_BUFG | channels[5].active.u_channel/core/last_mac_q | rst_IBUF_inst/O    |               14 |            288 |
+|  clk_IBUF_BUFG |                                              | rst_IBUF_inst/O    |              221 |           1722 |
++----------------+----------------------------------------------+--------------------+------------------+----------------+
+
+
